@@ -13,9 +13,9 @@ All content lives in `src/data/`:
 - `experience.ts`, `certifications.ts`, `skills.ts`
 
 Put static files (resume PDF, profile image, project banners) in `public/`.
-Empty sections show a placeholder; nothing is invented. Set the page title/description in `index.html`.
-The contact form opens the visitor's email app (mailto) using `profile.email`. For server-side delivery, connect a service like Formspree in `Contact.tsx`.
+Sections without content are hidden; nothing is invented. Set the page title/description in `index.html`.
+The contact section displays the email, phone, and social links configured in `profile.ts`.
 
 ## Publishing on GitHub Pages
 
-The repository includes a GitHub Actions workflow that builds this app and deploys `dist/` to GitHub Pages. Push this workspace to the `main` branch of the public `PriteshPatil097/Work` repository, then set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. The first successful workflow deployment will publish the site at `https://priteshpatil097.github.io/Work/`.
+The GitHub Actions workflow builds this app and deploys `dist/` to GitHub Pages. Make the `PriteshPatil097/qa-portfolio` repository public, push to its `main` branch, then set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. The first successful deployment will publish the site at `https://priteshpatil097.github.io/qa-portfolio/`.
