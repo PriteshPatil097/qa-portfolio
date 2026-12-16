@@ -17,7 +17,7 @@ export default function Hero() {
       <div className="relative mx-auto grid w-full max-w-6xl items-center gap-12 px-5 py-16 sm:px-8 lg:grid-cols-[1.2fr_0.8fr]">
         <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }}>
           <p className="glass mb-6 inline-flex items-center gap-2 rounded-full px-4 py-1.5 font-mono text-xs text-accent-soft">
-            <span className="h-2 w-2 animate-pulse rounded-full bg-emerald-400" /> Quality engineering, automated
+            <span className="h-2 w-2 animate-pulse rounded-full bg-emerald-400" /> QA Engineer Automation
           </p>
           <h1 className="font-display text-4xl font-bold leading-tight text-white sm:text-6xl">
             Hi, I'm <span className="gradient-text">{profile.name}</span>
