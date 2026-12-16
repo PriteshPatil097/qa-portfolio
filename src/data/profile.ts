@@ -6,12 +6,14 @@
 
 export const profile = {
   name: 'Pritesh Patil',
-  title: 'QA Engineer | Test Automation & Release Quality',
-  tagline: 'Automation-focused QA engineer with 6+ years in test strategy, framework design, API validation, and release regression.',
+  title: 'QA Engineer | Test Automation',
+  tagline: 'Automation-focused QA Engineer with 6+ years of experience in test strategy, automation framework development, API testing, end-to-end validation, and release quality assurance. Skilled in building scalable test automation frameworks and ensuring reliable, high-quality software releases.',
   about: [
-    'I am a QA Engineer with 6+ years of experience across functional, regression, exploratory, compatibility, and API testing for web and mobile applications. I have established QA processes and designed end-to-end automation with Playwright, TypeScript, and JavaScript, alongside Cypress, Mocha, and Selenium WebDriver.',
-    'I have integrated automated suites into CI/CD pipelines and supported release qualification through pre-production regression testing and defect retesting. My server-side troubleshooting experience includes Linux and Unix commands, SSH/PuTTY, application logs, process monitoring, service-status checks, and environment health checks.',
-    'I also use SQL for backend data verification and have explored AI/LLM-based QA with OpenAI and Claude APIs, including test-data generation and response evaluation. My strengths include analytical thinking, communication, quality ownership, mentoring, and cross-functional collaboration.',
+    'I am a QA Engineer with 6+ years of experience in software quality assurance, specializing in test automation, API testing, and end-to-end quality engineering across web and mobile applications.',
+    'I have hands-on experience in functional, regression, exploratory, compatibility, and API testing, along with establishing QA processes and building scalable automation frameworks using Playwright, TypeScript, JavaScript, Cypress, Mocha, and Selenium WebDriver.',
+    'I have integrated automated test suites into CI/CD pipelines to streamline regression testing and improve release confidence. My technical experience also includes server-side troubleshooting using Linux/Unix commands, SSH/PuTTY, application log analysis, process monitoring, service-status verification, and environment health checks.',
+    'Additionally, I use SQL for backend data validation and explore AI-driven QA solutions using OpenAI and Claude APIs, including automated test-case generation, dynamic test-data creation, and AI response evaluation.',
+    'I believe quality goes beyond finding bugs. It is about understanding business requirements, preventing production issues, improving testing efficiency, and delivering reliable software. I bring strong analytical thinking, ownership, communication, mentoring, and cross-functional collaboration to every project.',
   ],
   email: 'priteshpatil097@gmail.com',
   phone: '+91-8770500627',

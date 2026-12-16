@@ -1,7 +1,7 @@
 import { profile, statsConfig } from '@/data/profile'
 import { projects } from '@/data/projects'
 import { skillCategories } from '@/data/skills'
-import { CountUp, Reveal, SectionHeading } from './ui'
+import { CountUp, Reveal } from './ui'
 
 const techCount = new Set(skillCategories.flatMap((c) => c.skills)).size
 const years = statsConfig.careerStartYear ? Math.max(1, new Date().getFullYear() - statsConfig.careerStartYear) : null
@@ -17,7 +17,9 @@ const stats = [
 export default function About() {
   return (
     <section id="about" aria-labelledby="about-title" className="section">
-      <SectionHeading id="about-title" eyebrow="About me" title="Engineering quality into every release" />
+      <Reveal className="mb-12 max-w-2xl">
+        <h2 id="about-title" className="font-display text-3xl font-semibold text-white sm:text-4xl">About me</h2>
+      </Reveal>
       <div className="grid gap-10 lg:grid-cols-2">
         <Reveal className="space-y-5 text-base leading-relaxed text-slate-400">
           {profile.about.map((p, i) => <p key={i}>{p}</p>)}
